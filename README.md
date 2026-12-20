@@ -23,6 +23,7 @@ As Reaper is one of the most used audio editing software, here are usefull plugi
 
 ## Audio Mastering
 - [Auphonic](https://auphonic.com/) - A powerful and automatic audio masterer to have a clean and equalized render.
+- [LevelCheck](https://levelcheck.io) - In-browser audio loudness checker and one-click linear fixer for podcasts (-14/-16 LUFS) and Audible ACX with zero server uploads.
 
 ## Video Editing
 I don't do video editing, feel free to suggest
@@ -47,8 +48,3 @@ wordpress plugins ?
 to launch live sounds
 
 ## Audio-to-text transcription
-- Word in browser with Office 365 license
-- [Rev](https://www.rev.com) - The first 40min free then 0.25$/min
-
-## Virtual audio mixer
-- [Voicemeeter](https://vb-audio.com/Voicemeeter/) - Simple tool that permits to record audio from multiple real and virtual inputs. Free and Donationware.
