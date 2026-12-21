@@ -10,6 +10,7 @@ Opensource and community tools are favoured in this list, as they should be ever
 - [Reaper](https://www.reaper.fm/) - Versatile and powerful audio editor. Winrarlike license.
   - [ReaperMania](https://www.youtube.com/@REAPERMania) - Amazing youtube channel to learn basics
 - [Adobe Audition](https://www.adobe.com/fr/products/audition.html) - For those who like Adobe products
+- [QuietTake Noise Remover](https://noiseremover.site/) - Free browser-local RNNoise cleanup for short speech recordings; compare original/cleaned audio and export WAV, without an account or audio upload. Limited to 50 MB and five minutes.
 
 ### Reaper Plugins
 As Reaper is one of the most used audio editing software, here are usefull plugins (native or not) for podcast audio editing.
@@ -24,9 +25,10 @@ As Reaper is one of the most used audio editing software, here are usefull plugi
 ## Audio Mastering
 - [Auphonic](https://auphonic.com/) - A powerful and automatic audio masterer to have a clean and equalized render.
 - [LevelCheck](https://levelcheck.io) - In-browser audio loudness checker and one-click linear fixer for podcasts (-14/-16 LUFS) and Audible ACX with zero server uploads.
+- [Background Noise Remover](https://backgroundnoiseremover.co/) - Browser-based tool for cleaning steady room hiss, wind, fan noise, and 50/60Hz buzz from spoken audio and video clips, with a loudness-matched 30-second A/B preview.
 
 ## Video Editing
-I don't do video editing, feel free to suggest
+- [Podcast Thumbnail Extractor](https://github.com/REMvisual/podcast-thumbnail-extractor) - Open-source AI thumbnail picker for podcast videos; local CV + CNN scoring, no cloud.
 
 ## Distance recording
 - [zencastr](https://zencastr.com) - A freemium platform for recording. Works on Chromium browsers
