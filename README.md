@@ -24,6 +24,7 @@ As Reaper is one of the most used audio editing software, here are usefull plugi
 
 ## Audio Mastering
 - [Auphonic](https://auphonic.com/) - A powerful and automatic audio masterer to have a clean and equalized render.
+- [Background Noise Remover](https://backgroundnoiseremover.co/) - Browser-based tool for cleaning steady room hiss, wind, fan noise, and 50/60Hz buzz from spoken audio and video clips, with a loudness-matched 30-second A/B preview.
 
 ## Video Editing
 - [Podcast Thumbnail Extractor](https://github.com/REMvisual/podcast-thumbnail-extractor) - Open-source AI thumbnail picker for podcast videos; local CV + CNN scoring, no cloud.
